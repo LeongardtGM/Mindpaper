@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ежедневник</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Kurale&amp;display=swap" rel="stylesheet"/>
+<link href="custom.css" rel="stylesheet"/><link href="favorites.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+<div class="container header__container">
+<div class="header__content">
+<a class="header__logo" href="index.html">
+<img alt="Логотип компании" class="header__logo-img" src="images/img_logo.svg"/>
+</a>
+<nav class="header__nav">
+<ul class="header__menu">
+<li class="header__menu-item"><a class="header__menu-link" href="index.html">Главная</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="catalog.html">Каталог</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="custom.html">Кастом</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="about_us.html">О нас</a></li>
+<li class="header__menu-item header__menu-item--favorites"><a class="header__menu-link header__menu-link--favorites" href="favorites.html">Избранное<span class="favorites-count" data-favorites-count="">0</span></a></li></ul>
+</nav>
+</div>
+</div>
+</header>
+<main class="product-page">
+<section class="product-layout">
+<div class="product-gallery">
+<div class="product-thumbs">
+<button class="product-thumb is-active" data-preview="0" type="button">
+<img alt="Обложка спереди" src="images/img_product_card_1_1.png"/>
+</button>
+<button class="product-thumb" data-preview="1" type="button">
+<img alt="Обложка сбоку" src="images/img_product_card_1_2_1.png"/>
+</button>
+<button class="product-thumb" data-preview="2" type="button">
+<img alt="Разворот ежедневника" src="images/img_product_card_1_3_1.png"/>
+</button>
+</div>
+<div class="product-main-frame">
+<img alt="Ежедневник" class="product-main-img" src="images/img_product_card_1_1.png"/>
+</div>
+</div>
+<div class="custom-panel">
+<div class="custom-group custom-group--cover-color">
+<div class="custom-label">Выбрать цвет обложки</div>
+<div class="cover-swatches">
+<button class="cover-swatch is-active" data-color="1" type="button">
+<img alt="Светлая обложка" src="images/img_product_card_color_1.png"/>
+</button>
+<button class="cover-swatch" data-color="2" type="button">
+<img alt="Тёмная обложка" src="images/img_product_card_color_2.png"/>
+</button>
+<button class="cover-swatch" data-color="3" type="button">
+<img alt="Бордовая обложка" src="images/img_product_card_color_3.png"/>
+</button>
+</div>
+<div class="custom-label custom-label--text">Изменить текст:</div>
+<input class="text-input" maxlength="20" placeholder="DIARY" type="text"/>
+<input class="text-input" maxlength="20" placeholder="PAPIER" type="text"/>
+</div>
+<div class="custom-group custom-group--hardware">
+<div class="custom-label">Выбрать фурнитуру</div>
+<div class="hardware-list">
+<button class="hardware-card is-active" data-hardware="1" type="button">
+<img alt="Пружина" src="images/img_product_card_color_5.png"/>
+</button>
+<button class="hardware-card" data-hardware="2" type="button">
+<img alt="Клеевое крепление" src="images/img_product_card_color_4.png"/>
+</button>
+</div>
+<div class="custom-label custom-label--hardware-color">Выбрать цвет фурнитуры</div>
+<div class="metal-picker">
+<button class="metal metal--gold is-active" data-metal="gold" type="button"></button>
+<button class="metal metal--copper" data-metal="copper" type="button"></button>
+<button class="metal metal--silver" data-metal="silver" type="button"></button>
+</div>
+</div>
+<div class="custom-group">
+<div class="custom-label">Выбрать крепление</div>
+<button class="option-pill is-active" data-binding="glue" type="button">клеевое</button>
+<button class="option-pill" data-binding="rings" type="button">кольца</button>
+<button class="option-pill" data-binding="spiral" type="button">спираль</button>
+</div>
+<div class="custom-group">
+<div class="custom-label">Выбрать тип разлиновки</div>
+<button class="option-pill is-active" data-lines="line" type="button">линия</button>
+<button class="option-pill" data-lines="grid" type="button">клетка</button>
+<button class="option-pill" data-lines="dot" type="button">точка</button>
+</div>
+<div class="custom-group">
+<div class="custom-label">Выбрать тип обложки</div>
+<button class="option-pill is-active" data-cover="fabric" type="button">ткань</button>
+<button class="option-pill" data-cover="cardboard" type="button">картон</button>
+</div>
+<div class="custom-actions">
+<div class="buy-row">
+<div class="product-price">2.222 р.</div>
+<button class="cart-button" type="button">Заказать</button>
+</div>
+<button aria-label="Добавить в избранное" class="favorite-button custom-favorite" data-favorite-button="" data-favorite-id="custom-planner" data-favorite-image="images/img_product_card_1_1.png" data-favorite-price="2.222 р." data-favorite-title="Кастомный ежедневник MindPaper" data-favorite-url="custom.html" type="button"><img alt="" class="favorite-button__icon" src="images/icon_like_empty.png"/><span class="favorite-button__text">В избранное</span></button>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer-info">
+<div class="container">
+<div class="footer-info__inner">
+<div class="footer-info__brand">
+<div class="footer-info__logo-box">
+<img alt="MindPaper" class="footer-info__logo" src="images/img_logo.svg"/>
+</div>
+<div class="footer-info__about">
+                        MindPaper — о соединении<br/>
+                        планирования и самопознания.<br/>
+                        Наши ежедневники помогают<br/>
+                        лучше понять себя и свой путь, а Вселенная<br/>
+                        подсказывает, в каком направлении двигаться.
+                    </div>
+</div>
+<div class="footer-info__links-col">
+<div class="footer-info__heading">Ссылки</div>
+<a class="footer-link footer-link--social" href="https://www.youtube.com">
+<span class="footer-link__icon">▶</span>
+<span class="footer-link__text">https://www.youtube.com</span>
+</a>
+<a class="footer-link footer-link--social" href="https://t.me/MindPaper_web">
+<span class="footer-link__icon">
+<img alt="Telegram" class="footer-link__svg" src="images/img_icon_telegram.svg"/>
+</span>
+<span class="footer-link__text">https://t.me/MindPaper_web</span>
+</a>
+<a class="footer-link footer-link--social" href="https://vk.com/club238450456">
+<span class="footer-link__icon">vk</span>
+<span class="footer-link__text">https://vk/MindPaper</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<div aria-hidden="true" class="order-modal">
+<div class="order-modal__overlay" data-order-close=""></div>
+<div aria-labelledby="order-modal-title" aria-modal="true" class="order-modal__window" role="dialog">
+<button aria-label="Закрыть окно" class="order-modal__close" data-order-close="" type="button">×</button>
+<h2 class="order-modal__title" id="order-modal-title">Оформление заказа</h2>
+<form class="order-form">
+<div class="order-product">
+<div class="order-product__thumb">
+<img alt="Ваш товар" class="order-product__img" src="images/img_product_card_1_1.png"/>
+</div>
+<div class="order-product__info">
+<div class="order-form__label">Ваш товар</div>
+<div class="order-product__name">Ежедневник MindPaper</div>
+</div>
+</div>
+<div class="order-form__price-row">
+<span class="order-form__label">Цена</span>
+<span class="order-form__price">2.222 р.</span>
+</div>
+<label class="order-form__field">
+<span class="order-form__label">Добавить пожелание</span>
+<textarea class="order-form__textarea" name="wish" placeholder="Например: упаковать как подарок"></textarea>
+</label>
+<label class="order-form__field">
+<span class="order-form__label">Выберите адрес доставки</span>
+<input class="order-form__input" name="address" placeholder="Город, улица, дом, квартира" required="" type="text"/>
+</label>
+<div class="order-form__grid">
+<label class="order-form__field">
+<span class="order-form__label">Номер телефона</span>
+<input class="order-form__input" name="phone" placeholder="+7 999 999-99-99" required="" type="tel"/>
+</label>
+<label class="order-form__field">
+<span class="order-form__label">Почта</span>
+<input class="order-form__input" name="email" placeholder="mail@example.com" required="" type="email"/>
+</label>
+</div>
+<button class="order-form__submit" type="submit">Заказать</button>
+</form>
+</div>
+</div>
+<script defer="" src="custom.js"></script>
+<script defer="True" src="favorites.js"></script></body>
+</html>

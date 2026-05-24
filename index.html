@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Персональный планер</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Kurale&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/><link href="favorites.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+<div class="container header__container">
+<div class="header__content">
+<a class="header__logo" href="index.html">
+<img alt="Логотип компании" class="header__logo-img" src="images/img_logo.svg"/>
+</a>
+<nav class="header__nav">
+<ul class="header__menu">
+<li class="header__menu-item"><a class="header__menu-link" href="index.html">Главная</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="catalog.html">Каталог</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="custom.html">Кастом</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="about_us.html">О нас</a></li>
+
+<li class="header__menu-item header__menu-item--favorites"><a class="header__menu-link header__menu-link--favorites" href="favorites.html">Избранное<span class="favorites-count" data-favorites-count="">0</span></a></li></ul>
+</nav>
+</div>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="container hero__container">
+<!-- Основной прямоугольник фона -->
+<div class="hero__background"></div>
+<!-- Контейнер-маска для центрального изображения -->
+<div class="hero__image-wrapper">
+<div class="hero__image-mask"></div>
+</div>
+<!-- Бежевый прямоугольник для текста -->
+<div class="hero__text-bg"></div>
+<!-- Текст "получи свой персональный планер" -->
+<h1 class="hero__title">Получи свой<br/>персональный планер</h1>
+</div>
+</section>
+<!-- BESTSELLERS / ГОРИЗОНТАЛЬНЫЙ СКРОЛЛ -->
+<section aria-labelledby="bestsellers-title" class="bestsellers">
+<div class="container">
+<div class="bestsellers__inner">
+<h2 class="bestsellers__title" id="bestsellers-title">Бестселлеры</h2>
+<div aria-label="Список бестселлеров" class="bestsellers__slider" id="bestsellersSlider" tabindex="0">
+<button aria-label="Прокрутить влево" class="bestsellers__arrow bestsellers__arrow--prev" id="bestPrevBtn">
+<span>&lt;</span>
+</button>
+<div class="bestsellers__viewport">
+<div class="bestsellers__track" id="bestsellersTrack">
+<article class="planner-card">
+<a class="planner-card__link" href="product_card.html?id=19">
+<div class="planner-card__image">
+<img alt="19 аркан" src="images/img_pl_1.png"/>
+</div>
+<h3 class="planner-card__title">19 аркан</h3>
+<p class="planner-card__text">Планер — ежедневник на 2026</p>
+</a>
+</article>
+<article class="planner-card">
+<a class="planner-card__link" href="product_card.html?id=2">
+<div class="planner-card__image">
+<img alt="Дневник self-care" src="images/img_pl_2.png"/>
+</div>
+<h3 class="planner-card__title">Дневник self-care</h3>
+<p class="planner-card__text">Планер заботы о себе</p>
+</a>
+</article>
+<article class="planner-card">
+<a class="planner-card__link" href="product_card.html?id=3">
+<div class="planner-card__image">
+<img alt="Дневник снов" src="images/img_pl_3.png"/>
+</div>
+<h3 class="planner-card__title">Дневник снов</h3>
+<p class="planner-card__text">Планер сновидений</p>
+</a>
+</article>
+<article class="planner-card">
+<a class="planner-card__link" href="product_card.html?id=4">
+<div class="planner-card__image">
+<img alt="20 аркан" src="images/img_pl_4.png"/>
+</div>
+<h3 class="planner-card__title">20 аркан</h3>
+<p class="planner-card__text">Планер — ежедневник на 2026</p>
+</a>
+</article>
+<article class="planner-card">
+<a class="planner-card__link" href="product_card.html?id=5">
+<div class="planner-card__image">
+<img alt="18 аркан" src="images/img_pl_5.png"/>
+</div>
+<h3 class="planner-card__title">18 аркан</h3>
+<p class="planner-card__text">Планер — ежедневник на 2026</p>
+</a>
+</article>
+<article class="planner-card">
+<a class="planner-card__link" href="product_card.html?id=6">
+<div class="planner-card__image">
+<img alt="Flower notebook" src="images/img_pl_6.png"/>
+</div>
+<h3 class="planner-card__title">Flower</h3>
+<p class="planner-card__text">Лёгкий цветочный блокнот</p>
+</a>
+</article>
+<article class="planner-card">
+<a class="planner-card__link" href="product_card.html?id=7">
+<div class="planner-card__image">
+<img alt="Lucinda Dean" src="images/img_pl_7.png"/>
+</div>
+<h3 class="planner-card__title">Lucinda Dean</h3>
+<p class="planner-card__text">Авторский планер с паттерном</p>
+</a>
+</article>
+</div>
+</div>
+<button aria-label="Прокрутить вправо" class="bestsellers__arrow bestsellers__arrow--next" id="bestNextBtn">
+<span>&gt;</span>
+</button>
+</div>
+<div aria-hidden="true" class="bestsellers__dots" id="bestsellersDots"></div>
+</div>
+</div>
+</section>
+<!-- ACCESSORIES -->
+<section class="features-section">
+<div class="container">
+<div class="features-box">
+<article class="feature-card">
+<a class="feature-card__image-wrap" href="catalog.html">
+<div class="feature-card__image-stack">
+<img alt="Пишущие принадлежности" class="feature-card__img feature-card__img--default" src="images/img_default_1.png"/>
+<img alt="" aria-hidden="true" class="feature-card__img feature-card__img--hover" src="images/img_variant_1.png"/>
+</div>
+</a>
+<div class="feature-card__title">Пишущие<br/>принадлежности</div>
+<div class="feature-card__text">
+                    Большое разнообразие<br/>
+                    ручек - от перьевых до<br/>
+                    шариковых.
+                </div>
+</article>
+<article class="feature-card">
+<a class="feature-card__image-wrap" href="catalog.html">
+<div class="feature-card__image-stack">
+<img alt="Материалы для оформления" class="feature-card__img feature-card__img--default" src="images/img_default_2.png"/>
+<img alt="" aria-hidden="true" class="feature-card__img feature-card__img--hover" src="images/img_variant_2.png"/>
+</div>
+</a>
+<div class="feature-card__title">Материалы для<br/>оформления</div>
+<div class="feature-card__text">
+                    Авторские скотчи с<br/>
+                    перфорацией и<br/>
+                    прозрачностью.
+                </div>
+</article>
+<article class="feature-card">
+<a class="feature-card__image-wrap" href="catalog.html">
+<div class="feature-card__image-stack">
+<img alt="Закладки и разделители" class="feature-card__img feature-card__img--default" src="images/img_default_3.png"/>
+<img alt="" aria-hidden="true" class="feature-card__img feature-card__img--hover" src="images/img_variant_3.png"/>
+</div>
+</a>
+<div class="feature-card__title">Закладки и<br/>разделители</div>
+<div class="feature-card__text">
+                    Металлические, бумажные и<br/>
+                    тканевые закладки разных<br/>
+                    форм и размеров
+                </div>
+</article>
+</div>
+</div>
+</section>
+<!-- FOOTER INFO -->
+<footer class="footer-info">
+<div class="container">
+<div class="footer-info__inner">
+<div class="footer-info__brand">
+<div class="footer-info__logo-box">
+<img alt="MindPaper" class="footer-info__logo" src="images/img_logo.svg"/>
+</div>
+<div class="footer-info__about">
+                    MindPaper — о соединении<br/>
+                    планирования и самопознания.<br/>
+                    Наши ежедневники помогают<br/>
+                    лучше понять себя и свой путь, а Вселенная<br/>
+                    подсказывает, в каком направлении двигаться.
+              
+                </div>
+</div>
+<div class="footer-info__links-col">
+<div class="footer-info__heading">Ссылки</div>
+<a class="footer-link footer-link--social" href="https://www.youtube.com">
+<span class="footer-link__icon">▶</span>
+<span class="footer-link__text">https://www.youtube.com</span>
+</a>
+<a class="footer-link footer-link--social" href="https://t.me/MindPaper_web">
+<span class="footer-link__icon">
+<img alt="Telegram" class="footer-link__svg" src="images/img_icon_telegram.svg"/>
+</span>
+<span class="footer-link__text">https://t.me/MindPaper_web</span>
+</a>
+<a class="footer-link footer-link--social" href="https://vk.com/club238450456">
+<span class="footer-link__icon">vk</span>
+<span class="footer-link__text">https://vk.com</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<script defer="" src="script.js"></script></main><script defer="True" src="favorites.js"></script></body></html>

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Персональный планер</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Kurale&amp;display=swap" rel="stylesheet"/>
+<link href="catalog.css" rel="stylesheet"/><link href="favorites.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+<div class="container header__container">
+<div class="header__content">
+<a class="header__logo" href="index.html">
+<img alt="Логотип компании" class="header__logo-img" src="images/img_logo.svg"/>
+</a>
+<nav class="header__nav">
+<ul class="header__menu">
+<li class="header__menu-item"><a class="header__menu-link" href="index.html">Главная</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="catalog.html">Каталог</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="custom.html">Кастом</a></li>
+<li class="header__menu-item"><a class="header__menu-link" href="about_us.html">О нас</a></li>
+<li class="header__menu-item header__menu-item--favorites"><a class="header__menu-link header__menu-link--favorites" href="favorites.html">Избранное<span class="favorites-count" data-favorites-count="">0</span></a></li></ul>
+</nav>
+</div>
+</div>
+</header>
+<main class="catalog-page">
+<section class="catalog-filter-section">
+<div class="catalog-container">
+<details class="catalog-filter">
+<summary class="catalog-filter__button">Фильтры</summary>
+<div class="catalog-filter__panel">
+<div class="filter-group filter-group--price">
+<h3>Цена</h3>
+<label>
+<input class="price-filter" data-max="2000" data-min="0" type="checkbox"/>
+        до 2.000 р.
+    </label>
+<label>
+<input class="price-filter" data-max="3000" data-min="2000" type="checkbox"/>
+        2.000–3.000 р.
+    </label>
+<label>
+<input class="price-filter" data-max="999999" data-min="3000" type="checkbox"/>
+        от 3.000 р.
+    </label>
+</div>
+<div class="filter-group">
+<h3>Тип планера</h3>
+<label>
+<input class="catalog-filter-checkbox" data-filter="planner" data-value="dated" type="checkbox"/>
+        датированный
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="planner" data-value="undated" type="checkbox"/>
+        не датированный
+    </label>
+</div>
+<div class="filter-group">
+<h3>Крепление листов</h3>
+<label>
+<input class="catalog-filter-checkbox" data-filter="binding" data-value="spiral" type="checkbox"/>
+        спираль
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="binding" data-value="glue" type="checkbox"/>
+        склейка
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="binding" data-value="rings" type="checkbox"/>
+        кольца
+    </label>
+</div>
+<div class="filter-group">
+<h3>Материал обложки</h3>
+<label>
+<input class="catalog-filter-checkbox" data-filter="material" data-value="leather" type="checkbox"/>
+        кожа
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="material" data-value="suede" type="checkbox"/>
+        замша
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="material" data-value="fabric" type="checkbox"/>
+        ткань
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="material" data-value="cardboard" type="checkbox"/>
+        картон
+    </label>
+</div>
+<div class="filter-group">
+<h3>Разлиновка</h3>
+<label>
+<input class="catalog-filter-checkbox" data-filter="lining" data-value="line" type="checkbox"/>
+        линия
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="lining" data-value="grid" type="checkbox"/>
+        клетка
+    </label>
+<label>
+<input class="catalog-filter-checkbox" data-filter="lining" data-value="dot" type="checkbox"/>
+        точка
+    </label>
+</div>
+</div></details>
+<div class="catalog-search">
+<input class="catalog-search__input" placeholder="Поиск по товарам" type="text"/>
+</div>
+</div>
+</section>
+<section class="catalog-products">
+<div class="catalog-products__inner">
+<div class="catalog-grid">
+<article class="catalog-card" data-binding="spiral" data-favorite-id="product-1" data-favorite-image="images/img_product_card_1_1.png" data-favorite-price="2.222 р." data-favorite-title="Ежедневник на 2026" data-favorite-url="product_card.html?id=1" data-lining="line" data-material="fabric" data-planner="dated" data-price="2222">
+<a class="catalog-card__link" href="product_card.html?id=1">
+<div class="catalog-card__image-box">
+<img alt="Ежедневник на 2026" class="catalog-card__image" src="images/img_product_card_1_1.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-1" data-favorite-image="images/img_product_card_1_1.png" data-favorite-price="2.222 р." data-favorite-title="Ежедневник на 2026" data-favorite-url="product_card.html?id=1" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">Ежедневник на 2026</h2>
+<p class="catalog-card__text">
+            Цветочный тканевый ежедневник на 2026 с датированными страницами по неделям.
+        </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">2.222 р.</div>
+</a>
+</article>
+<article class="catalog-card" data-binding="glue" data-favorite-id="product-5" data-favorite-image="images/img_pl_5.png" data-favorite-price="1.999 р." data-favorite-title="18 аркан" data-favorite-url="product_card.html?id=5" data-lining="grid" data-material="cardboard" data-planner="dated" data-price="1999">
+<a class="catalog-card__link" href="product_card.html?id=5">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_5.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-5" data-favorite-image="images/img_pl_5.png" data-favorite-price="1.999 р." data-favorite-title="18 аркан" data-favorite-url="product_card.html?id=5" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">18 аркан</h2>
+<p class="catalog-card__text">
+            Планер - ежедневник в твердом переплете, 2026
+        </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--4 is-active" data-image="images/img_pl_5.png"></span>
+<span class="catalog-card__color catalog-card__color--5" data-image="images/img_catalog_1.png"></span>
+<span class="catalog-card__color catalog-card__color--6" data-image="images/img_catalog_2.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">1.999 р.</div>
+</a>
+</article>
+<article aria-label="20 аркан" class="catalog-card" data-binding="rings" data-favorite-id="product-4" data-favorite-image="images/img_pl_4.png" data-favorite-price="3.000 р." data-favorite-title="20 аркан" data-favorite-url="product_card.html?id=4" data-lining="dot" data-material="leather" data-planner="dated" data-price="3000" role="link" tabindex="0">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_4.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-4" data-favorite-image="images/img_pl_4.png" data-favorite-price="3.000 р." data-favorite-title="20 аркан" data-favorite-url="product_card.html?id=4" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">20 аркан</h2>
+<p class="catalog-card__text">
+        Планер - ежедневник в твердом переплете, 2026
+    </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">3.000 р.</div>
+</article>
+<article aria-label="19 аркан" class="catalog-card" data-binding="spiral" data-favorite-id="product-19" data-favorite-image="images/img_pl_1.png" data-favorite-price="2.222 р." data-favorite-title="19 аркан" data-favorite-url="product_card.html?id=19" data-lining="line" data-material="suede" data-planner="undated" data-price="2222" role="link" tabindex="0">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_1.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-19" data-favorite-image="images/img_pl_1.png" data-favorite-price="2.222 р." data-favorite-title="19 аркан" data-favorite-url="product_card.html?id=19" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">19 аркан</h2>
+<p class="catalog-card__text">
+        Планер — ежедневник на 2026
+    </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">2.222 р.</div>
+</article>
+<article aria-label="Дневник снов" class="catalog-card" data-binding="glue" data-favorite-id="product-3" data-favorite-image="images/img_pl_3.png" data-favorite-price="2.150 р." data-favorite-title="Дневник снов" data-favorite-url="product_card.html?id=3" data-lining="grid" data-material="fabric" data-planner="undated" data-price="2150" role="link" tabindex="0">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_3.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-3" data-favorite-image="images/img_pl_3.png" data-favorite-price="2.150 р." data-favorite-title="Дневник снов" data-favorite-url="product_card.html?id=3" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">Дневник снов</h2>
+<p class="catalog-card__text">
+        Планер сновидений
+    </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">2.150 р.</div>
+</article>
+<article aria-label="Дневник self-care" class="catalog-card" data-binding="rings" data-favorite-id="product-2" data-favorite-image="images/img_pl_2.png" data-favorite-price="2.490 р." data-favorite-title="Дневник self-care" data-favorite-url="product_card.html?id=2" data-lining="dot" data-material="cardboard" data-planner="dated" data-price="2490" role="link" tabindex="0">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_2.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-2" data-favorite-image="images/img_pl_2.png" data-favorite-price="2.490 р." data-favorite-title="Дневник self-care" data-favorite-url="product_card.html?id=2" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">Дневник self-care</h2>
+<p class="catalog-card__text">
+        Планер заботы о себе
+    </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">2.490 р.</div>
+</article>
+<article aria-label="Flower" class="catalog-card" data-binding="glue" data-favorite-id="product-6" data-favorite-image="images/img_pl_6.png" data-favorite-price="1.990 р." data-favorite-title="Flower" data-favorite-url="product_card.html?id=6" data-lining="grid" data-material="fabric" data-planner="undated" data-price="1990" role="link" tabindex="0">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_6.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-6" data-favorite-image="images/img_pl_6.png" data-favorite-price="1.990 р." data-favorite-title="Flower" data-favorite-url="product_card.html?id=6" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">Flower</h2>
+<p class="catalog-card__text">
+        Лёгкий цветочный блокнот
+    </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">1.990 р.</div>
+</article>
+<article aria-label="Lucinda Dean" class="catalog-card" data-binding="spiral" data-favorite-id="product-7" data-favorite-image="images/img_pl_7.png" data-favorite-price="2.890 р." data-favorite-title="Lucinda Dean" data-favorite-url="product_card.html?id=7" data-lining="line" data-material="fabric" data-planner="dated" data-price="2890" role="link" tabindex="0">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_7.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-7" data-favorite-image="images/img_pl_7.png" data-favorite-price="2.890 р." data-favorite-title="Lucinda Dean" data-favorite-url="product_card.html?id=7" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">Lucinda Dean</h2>
+<p class="catalog-card__text">
+        Авторский планер с паттерном
+    </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">2.890 р.</div>
+</article>
+<article aria-label="Wood notebook" class="catalog-card" data-binding="spiral" data-favorite-id="product-8" data-favorite-image="images/img_pl_8.png" data-favorite-price="2.222 р." data-favorite-title="Wood notebook" data-favorite-url="product_card.html?id=8" data-lining="line" data-material="leather" data-planner="undated" data-price="2222" role="link" tabindex="0">
+<div class="catalog-card__image-box">
+<img alt="" class="catalog-card__image" src="images/img_pl_8.png"/>
+<button aria-label="Добавить в избранное" class="catalog-card__like favorite-icon-button" data-favorite-button="" data-favorite-id="product-8" data-favorite-image="images/img_pl_8.png" data-favorite-price="2.222 р." data-favorite-title="Wood notebook" data-favorite-url="product_card.html?id=8" type="button">
+<img alt="" class="catalog-card__like-img favorite-button__icon" src="images/icon_like_empty.png"/>
+</button>
+</div>
+<h2 class="catalog-card__title">Wood notebook</h2>
+<p class="catalog-card__text">
+        Планер с природным мотивом обложки
+    </p>
+<div class="catalog-card__colors">
+<div class="catalog-card__colors">
+<span class="catalog-card__color catalog-card__color--1 is-active" data-image="images/img_product_card_1_1.png"></span>
+<span class="catalog-card__color catalog-card__color--2" data-image="images/img_product_card_2_1.png"></span>
+<span class="catalog-card__color catalog-card__color--3" data-image="images/img_product_card_3_1.png"></span>
+</div>
+</div>
+<div class="catalog-card__price">2.222 р.</div>
+</article>
+</div>
+</div>
+</section>
+</main>
+<script defer="" src="catalog.js"></script>
+<script defer="True" src="favorites.js"></script></body>
+</html>
+<!-- FOOTER INFO -->
+<footer class="footer-info">
+<div class="container">
+<div class="footer-info__inner">
+<div class="footer-info__brand">
+<div class="footer-info__logo-box">
+<img alt="MindPaper" class="footer-info__logo" src="images/img_logo.svg"/>
+</div>
+<div class="footer-info__about">
+                    MindPaper — о соединении<br/>
+                    планирования и самопознания.<br/>
+                    Наши ежедневники помогают<br/>
+                    лучше понять себя и свой путь, а Вселенная<br/>
+                    подсказывает, в каком направлении двигаться.
+              
+                </div>
+</div>
+<div class="footer-info__links-col">
+<div class="footer-info__heading">Ссылки</div>
+<a class="footer-link footer-link--social" href="https://www.youtube.com">
+<span class="footer-link__icon">▶</span>
+<span class="footer-link__text">https://www.youtube.com</span>
+</a>
+<a class="footer-link footer-link--social" href="https://t.me/MindPaper_web">
+<span class="footer-link__icon">
+<img alt="Telegram" class="footer-link__svg" src="images/img_icon_telegram.svg"/>
+</span>
+<span class="footer-link__text">https://t.me/MindPaper_web</span>
+</a>
+<a class="footer-link footer-link--social" href="https://vk.com/club238450456">
+<span class="footer-link__icon">vk</span>
+<span class="footer-link__text">https://vk/MindPaper</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<script defer="" src="script.js"></script>

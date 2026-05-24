@@ -1,0 +1,425 @@
+/* Заголовок */
+.hero__title {
+    position: absolute;
+    top: 221px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Kurale', serif;
+    font-size: 40px;
+    font-weight: normal;
+    color: #000000;
+    text-align: center;
+    line-height: 1.2;
+    width: 520px;
+    z-index: 2;
+    margin: 0;
+}
+
+/* Основной контейнер секции "О нас" */
+.about-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Общий стиль блока */
+.about-block {
+    background-color: #A18870; /* можно оставить для других блоков */
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 60px;
+    color: #000;
+}
+
+/* Белый блок с рамкой и мягкими углами */
+.about-block.white-bg {
+    background-color: #FAF7F0;
+    border-radius: 40px;            /* мягкие углы */
+    padding: 32px;
+    margin-bottom: 55px;
+    color: #000;
+    border: 20px solid #A99377;     /* рамка */
+}
+
+/* Заголовки h2 блока "О нас" */
+.about-block h2 {
+    
+    font-family: 'Kurale', serif;
+    font-size: 24px;
+    color: #000000;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* Параграфы блока "О нас" */
+
+.about-block p {
+    font-family: 'Kurale', serif;
+    font-size: 28px;
+    color: #000000;
+    text-decoration: none;
+ 
+    width: 100%;
+    line-height: 1.5; /* для читаемости */
+}
+
+/* Сетка изображений */
+.about-images-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Верхний ряд с тремя изображениями */
+.row-top {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.row-top img {
+    border-radius: 55px;
+    object-fit: cover;
+}
+
+.img-1 {
+    width: 485px;
+    height: 301px;
+}
+
+.img-2 {
+    width: 272px;
+    height: 301px;
+}
+
+.img-3 {
+    width: 490px;
+    height: 301px;
+}
+
+/* Нижний ряд с длинным изображением */
+.row-bottom {
+    display: flex;
+    justify-content: center;
+}
+
+.img-4 {
+    width: 1320px;
+    height: 301px;
+    border-radius: 55px;
+    object-fit: cover;
+}
+
+
+h2 {
+    font-family: 'Kurale', serif;
+    font-size: 28px;
+    color: #270C01;
+    text-align: center;      /* центрируем текст */
+    margin: 50px 0 0 0;    /* верхний отступ 100px */
+    
+}
+
+
+.about-block + h2 {
+    margin-top: 10px;   /* отступ сверху от предыдущего блока */
+    margin-bottom: 50px; /* отступ снизу до следующего блока */
+    text-align: center; /* выравнивание по центру */
+    font-family: 'Kurale', serif;
+    font-size: 28px; /* размер шрифта */
+    color: #270C01;
+}
+
+
+.footer-link__svg {
+    width: 25px;
+    height: 25px;
+    display: block;
+    object-fit: contain;
+}
+
+
+/* ========== MOBILE ADAPTATION ========== */
+@media (max-width: 1024px) {
+    .about-section {
+        padding: 40px 20px;
+    }
+
+    .about-block {
+        padding: 24px;
+        margin-bottom: 40px;
+    }
+
+    .about-block p {
+        font-size: 22px;
+    }
+
+    .about-block h2 {
+        font-size: 22px;
+    }
+
+    .about-images-grid .row-top {
+        flex-direction: column;
+        gap: 16px;
+        align-items: center;
+    }
+
+    .about-images-grid .row-top img {
+        width: 90%;
+        max-width: 485px;
+        height: auto;
+    }
+
+    .about-images-grid .row-bottom img {
+        width: 95%;
+        height: auto;
+    }
+}
+
+@media (max-width: 650px) {
+    .about-section {
+        padding: 30px 16px;
+    }
+
+    .about-block {
+        padding: 18px;
+        margin-bottom: 30px;
+    }
+
+    .about-block p {
+        font-size: 18px;
+    }
+
+    .about-block h2 {
+        font-size: 20px;
+    }
+
+    .about-images-grid .row-top img,
+    .about-images-grid .row-bottom img {
+        width: 100%;
+        height: auto;
+        border-radius: 40px;
+    }
+}
+
+/* ========== MOBILE ADAPTATION ADDED ========== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1200px) {
+    .container,
+    .catalog-container {
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .header__content {
+        height: auto;
+        min-height: 130px;
+        padding: 18px 0;
+        gap: 22px;
+    }
+
+    .header__logo {
+        width: 150px;
+        height: 92px;
+    }
+
+    .header__menu {
+        gap: 12px;
+    }
+
+    .header__menu-item,
+    .header__account-item {
+        width: 128px;
+        height: 58px;
+    }
+
+    .header__cart-item {
+        width: 64px;
+        height: 58px;
+    }
+
+    .header__menu-link,
+    .header__account-link {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container,
+    .catalog-container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .header__container {
+        padding: 0 14px;
+    }
+
+    .header__content {
+        flex-direction: column;
+        align-items: stretch;
+        min-height: 0;
+        padding: 18px 0 20px;
+    }
+
+    .header__logo {
+        align-self: center;
+        width: 132px;
+        height: 80px;
+    }
+
+    .header__nav {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .header__menu {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        justify-content: stretch;
+    }
+
+    .header__menu-item,
+    .header__cart-item,
+    .header__account-item {
+        width: 100%;
+        height: 52px;
+    }
+
+    .header__menu-link,
+    .header__account-link {
+        font-size: 18px;
+    }
+
+    .cart-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .footer-info {
+        padding: 30px 0 34px;
+        margin-top: 40px;
+    }
+
+    .footer-info__inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer-info__brand,
+    .footer-info__links-col,
+    .footer-info__help-col {
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-info__about {
+        max-width: 100%;
+    }
+
+    .footer-info__heading {
+        margin-bottom: 14px;
+    }
+
+    .footer-link {
+        width: 100%;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .footer-link__text,
+    .footer-pill {
+        max-width: 100%;
+        min-width: 0;
+        word-break: break-word;
+    }
+}
+
+@media (max-width: 480px) {
+    .container,
+    .catalog-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .header__menu {
+        grid-template-columns: 1fr;
+    }
+
+    .header__menu-item,
+    .header__cart-item,
+    .header__account-item {
+        height: 48px;
+    }
+
+    .header__menu-link,
+    .header__account-link {
+        font-size: 17px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .hero__title {
+        position: static;
+        transform: none;
+        width: auto;
+        margin: 28px auto 0;
+        padding: 0 18px;
+        font-size: 30px;
+    }
+
+    .about-section {
+        padding: 34px 18px;
+    }
+
+    .about-block.white-bg {
+        border-width: 12px;
+        border-radius: 28px;
+        padding: 22px;
+    }
+
+    h2,
+    .about-block + h2 {
+        font-size: 24px;
+        margin-bottom: 28px;
+    }
+
+    .row-top,
+    .row-bottom {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero__title {
+        font-size: 25px;
+    }
+
+    .about-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .about-block.white-bg {
+        border-width: 8px;
+        border-radius: 22px;
+        padding: 16px;
+    }
+
+    .about-block p {
+        font-size: 17px;
+        line-height: 1.45;
+    }
+}
+

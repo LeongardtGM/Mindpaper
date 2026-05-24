@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Избранное — MindPaper</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kurale&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="favorites.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__content">
+                <a href="index.html" class="header__logo">
+                    <img src="images/img_logo.svg" alt="Логотип компании" class="header__logo-img">
+                </a>
+
+                <nav class="header__nav">
+                    <ul class="header__menu">
+                        <li class="header__menu-item"><a href="index.html" class="header__menu-link">Главная</a></li>
+                        <li class="header__menu-item"><a href="catalog.html" class="header__menu-link">Каталог</a></li>
+                        <li class="header__menu-item"><a href="custom.html" class="header__menu-link">Кастом</a></li>
+                        <li class="header__menu-item"><a href="about_us.html" class="header__menu-link">О нас</a></li>
+                        <li class="header__menu-item header__menu-item--favorites">
+                            <a href="favorites.html" class="header__menu-link header__menu-link--favorites">
+                                Избранное
+                                <span class="favorites-count" data-favorites-count>0</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="favorites-page">
+        <section class="favorites-hero" aria-labelledby="favorites-title">
+            <div class="favorites-hero__eyebrow">MindPaper</div>
+            <h1 class="favorites-hero__title" id="favorites-title">Избранное</h1>
+            <p class="favorites-hero__text">
+                Здесь хранятся планеры, которые вам понравились. Сейчас в избранном: <span data-favorites-total>0</span>.
+            </p>
+        </section>
+
+        <section class="favorites-list" data-favorites-list aria-label="Список избранных товаров"></section>
+
+        <section class="favorites-empty" data-favorites-empty hidden>
+            <h2 class="favorites-empty__title">В избранном пока пусто</h2>
+            <p class="favorites-empty__text">Нажмите на сердечко в каталоге, карточке товара или кастомизации — товар появится здесь.</p>
+            <a class="favorites-empty__button" href="catalog.html">Перейти в каталог</a>
+        </section>
+    </main>
+
+    <footer class="footer-info">
+        <div class="container">
+            <div class="footer-info__inner">
+                <div class="footer-info__brand">
+                    <div class="footer-info__logo-box">
+                        <img src="images/img_logo.svg" alt="MindPaper" class="footer-info__logo">
+                    </div>
+
+                    <div class="footer-info__about">
+                        MindPaper — о соединении<br>
+                        планирования и самопознания.<br>
+                        Наши ежедневники помогают<br>
+                        лучше понять себя и свой путь, а Вселенная<br>
+                        подсказывает, в каком направлении двигаться.
+                    </div>
+                </div>
+
+                <div class="footer-info__links-col">
+                    <div class="footer-info__heading">Ссылки</div>
+
+                    <a href="https://www.youtube.com" class="footer-link footer-link--social">
+                        <span class="footer-link__icon">▶</span>
+                        <span class="footer-link__text">https://www.youtube.com</span>
+                    </a>
+
+                    <a href="https://t.me/MindPaper_web" class="footer-link footer-link--social">
+                        <span class="footer-link__icon">
+                            <img src="images/img_icon_telegram.svg" alt="Telegram" class="footer-link__svg">
+                        </span>
+                        <span class="footer-link__text">https://t.me/MindPaper_web</span>
+                    </a>
+
+                    <a href="https://vk.com/club238450456" class="footer-link footer-link--social">
+                        <span class="footer-link__icon">vk</span>
+                        <span class="footer-link__text">https://vk/MindPaper</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="favorites.js" defer></script>
+</body>
+</html>
